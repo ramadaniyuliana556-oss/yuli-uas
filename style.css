@@ -1,0 +1,236 @@
+/* navbar */
+.navbar {
+    background: #641bb1;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+.nav-brand {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0 !important;
+}
+.brand-icon {
+    font-size: 45px;
+    line-height: 1;
+    margin-right: -25px;
+    padding: 0;
+}
+.nav-brand h1 {
+    font-size: 23px;
+    margin: 0;
+    white-space: nowrap;
+}
+.nav-brand p {
+    margin: 5px 0 0;
+    font-size: 23px;
+    color: #e5d5ff;
+}
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.navbar nav a:hover {
+    color: #e5d5ff;
+}
+main {
+    background: #ffffff;
+    padding: 30px 40px;
+    min-height: 400px;
+}
+.container {
+    max-width: 1200px;
+    margin-bottom: 0 auto;
+}
+main h2 {
+    color: #641bb1;
+    margin-bottom: 20px;
+}
+.btn-edit,
+.btn-hapus {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 3px;
+    transition: 0.3s;
+}
+.btn-edit {
+    background-color: #641bb1;
+}
+.btn-edit:hover {
+    background-color: #4b1488;
+}
+.btn-delete {
+    background-color: #e53935;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+.btn-delete:hover {
+    background-color: #ab0606;
+}
+.container form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    gap: 10px;
+}
+.container form label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+.container form input,
+.container form select,
+.container form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+.container form button {
+    background: #641bb1;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.container form button:hover {
+    background: #4b1488;
+}
+.judul-data {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.judul-data h2 {
+    margin: 0;
+    color: #641bb1;
+}
+.btn-tambah {
+    background: #641bb1;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.btn-tambah:hover {
+    background: #4b1488;
+}
+.judul-data .btn-tambah {
+    display: inline-block;
+    margin: 0;
+    float: none;
+}
+.home-container {
+    max-width: 1200px;
+    margin: 30px auto;
+}
+.home-welcome {
+    background: linear-gradient(135deg, #641bb1, #8e44ad);
+    color: white;
+    padding: 45px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px rgb(0, 0, 0, 0.15);
+}
+.home-welcome h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+.home-welcome h2 {
+    color: white;
+    font-size: 27px;
+}
+.home-welcome p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 20px auto;
+}
+.home-button {
+    display: inline-block;
+    background: white;
+    color: #641bb1;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+.home-button:hover {
+    background: #e5d5ff;
+    transform: translateY(-3px);
+}
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+.home-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    border-bottom: 4px solid #641bb1;
+    transition: 0.3s;
+}
+.home-card:hover {
+    transform: translateY(-5px);
+}
+.home-card i {
+    font-size: 40px;
+    color: #641bb1;
+    margin-bottom: 15px;
+}
+.home-card h3 {
+    color: #641bb1;
+}
+.home-card p {
+    color: #555;
+    line-height: 1.6;
+}
+@media (max-width: 768px) {
+    .home-cards {
+        grid-template-columns: 1fr;
+    }
+    .home-welcome {
+        padding: 25px;
+    }
+    .home-welcome h1 {
+        font-size: 27px;
+    }
+    .home-welcome h2 {
+        font-size: 21px;
+    }
+}
