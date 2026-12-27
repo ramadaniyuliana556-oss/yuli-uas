@@ -14,7 +14,7 @@ if (isset($_POST['simpan'])) {
     $prodi = $_POST['prodi'];
 
     $update = mysqli_query($koneksi, "UPDATE mahasiswa SET nama_depan='$nama_depan', nama_belakang='$nama_belakang', gender='$gender',
-    alamat='alamat', prodi='$prodi', WHERE id='$id'");
+    alamat='$alamat', prodi='$prodi' WHERE id='$id'");
 
     if ($update) {
         echo "<script>alert('Data berhasil diubah!');
@@ -38,7 +38,7 @@ if (isset($_POST['simpan'])) {
             <option value="P" <?= $data['gender']=='P'?'selected':''; ?>>Perempuan</option>
         </select>
         <label>Alamat</label>
-        <input type="text" name="alamat" value="<?= htmlspecialchars($data['Alamat']); ?>" required>
+        <input type="text" name="alamat" value="<?= htmlspecialchars($data['alamat']); ?>" required>
         <label>Prodi</label>
         <input type="text" name="prodi" value="<?= htmlspecialchars($data['prodi']); ?>" required>
 
