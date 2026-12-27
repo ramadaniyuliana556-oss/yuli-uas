@@ -38,7 +38,7 @@ if (isset($_POST['simpan'])) {
             <option value="P" <?= $data['gender']=='P'?'selected':''; ?>>Perempuan</option>
         </select>
         <label>Alamat</label>
-        <input type="text" name="alamat" value="<?= htmlspecialchars($data['alamat']); ?>" required>
+        <input type="text" name="alamat" value="<?= htmlspecialchars($data['Alamat']); ?>" required>
         <label>Prodi</label>
         <input type="text" name="prodi" value="<?= htmlspecialchars($data['prodi']); ?>" required>
 
