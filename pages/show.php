@@ -30,6 +30,9 @@ if (!$query) {
             <?php
             $no = 1;
             while ($data = mysqli_fetch_assoc($query)) {
+                echo "<prev>";
+                print_r($data);
+                echo "</prev>";
                 ?>
 
                 <tr>
@@ -37,7 +40,7 @@ if (!$query) {
                     <td><?= htmlspecialchars($data['nama_depan']); ?></td>
                     <td><?= htmlspecialchars($data['nama_belakang']); ?></td>
                     <td><?= htmlspecialchars($data['gender']); ?></td>
-                    <td><?= htmlspecialchars($data['alamat']); ?></td>
+                    <td><?= htmlspecialchars($data['Alamat']); ?></td>
                     <td><?= htmlspecialchars($data['prodi']); ?></td>
                     <td>s
                         <a href="index.php?page=edit&id=<?= $data['Id']; ?>" class="btn-edit"> <i class="fas fa-pen"></i>🖉Edit</a>
