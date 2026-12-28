@@ -1,39 +1,31 @@
-<div class="tentang-page">
-    
-    <section class="tentang-hero">
-            <i class="fas fa-graduation-cap"></i>
-        </div>
+<di class="tentang-page">
 
-        <h1>Tentang Website</h1>
-        <p><span>Mengelola data mahasiswa dengan mudah, cepat, dan praktis.</span></p>
-    </section>
+    <div class="tentang-hero">
+        <h2>Tentang Website</h2>
+        <p>Mengelola data mahasiswa dengan mudah, cepat, dan praktis.</p>
+    </div>
 
-    <section class="tentang-content">
+    <div class="tentang-grid">
+
         <div class="tentang-card">
-            <i class="fas fa-bullseye"></i>
-        </div>
-        <h2>Tujuan</h2>
-        <p>Website ini dibuat untuk mempermudah pengelolaan dan penyimpanan data mahasiswa secara digital.</p>
-        <div>
-            <div class="tentang-card"></div>
-            <div class="tentang-card-icon">
-                <i class="fas fa-laptop-code"></i>
-            </div>
-            <h2>Teknologi</h2>
-            <p>Website ini menggunakan HTML,CSS, PHP, dan MySQL sebagai teknologi dalam pengembangan sistem.</p>
+            <h3><i class="fas fa-bullseye"></i>Tujuan</h3>
+            <p>Website ini dibuat untuk mempermudah pengelolaan dan penyimpan data mahasiswa secara digital.</p>
         </div>
 
         <div class="tentang-card">
-            <div class="tentang-card-icon">
-                <i class="fas fa-users"></i>
-            </div>
-            <h2>Manfaat</h2>
+            <h3><i class="fas fa-laptop-code"></i>Teknologi</h3>
+            <p>Website ini menggunakan HTML, CSS, PHP, dan MySQL sebagai teknologi dalam pengembangan sistem.</p>
+        </div>
+
+        <div class="tentang-card">
+            <h3><i class="fas fa-lightbulb"></i>Manfaat</h3>
             <p>Memudahkan pengguna dalam menambah, melihat, mengedit, dan menghapus data mahasiswa.</p>
         </div>
-    </section>
 
-    <section class="tentang-footer">
-        <h2>Belajar dan Berkembang Bersama Teknologi</h2>
+    </div>
+
+    <div class="tentang-footer">
+        <h3><i class="fas fa-graduation-cap"></i>Belajar dan Berkembang Bersama Teknologi</h3>
         <p>Website sederhana untuk pengelolaan data mahasiswa.</p>
-    </section>
+    </div>
 </div>
