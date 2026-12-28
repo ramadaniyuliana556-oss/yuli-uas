@@ -40,8 +40,8 @@ if (!$query) {
                     <td><?= htmlspecialchars($data['Alamat']); ?></td>
                     <td><?= htmlspecialchars($data['prodi']); ?></td>
                     <td>
-                        <a href="index.php?page=edit&id=<?= $data['Id']; ?>" class="btn-edit"> <i class="fas fa-pen"></i>🖉Edit</a>
-                        <a href="index.php?page=hapus&id=<?= $data['Id']; ?>" class="btn-delete" onclick="return confirm('Yakin ingin menghapus data ini')"><i class="fas fa-trash"></i>🗑Delete</a>
+                        <a href="index.php?page=edit&Id=<?= $data['Id']; ?>" class="btn-edit"> <i class="fas fa-pen"></i>🖉Edit</a>
+                        <a href="index.php?page=delete&Id=<?= $data['Id']; ?>" class="btn-delete" onclick="return confirm('Yakin ingin menghapus data ini')"><i class="fas fa-trash"></i>🗑Delete</a>
                     </td>
                 </tr>
                 <?php

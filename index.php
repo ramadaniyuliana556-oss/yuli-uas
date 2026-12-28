@@ -2,16 +2,17 @@
 include 'koneksi.php';
 
 $page = isset($_GET['page']) ? $_GET['page']: 'home';
-$halaman_allowed = array('home', 'tentang', 'kontak', 'show', 'edit', 'tambah');
+$halaman_allowed = array('home', 'tentang', 'kontak', 'show', 'edit', 'tambah', 'delete');
 $is_valid_page =in_array($page, $halaman_allowed, true) && file_exists("pages/$page.php");
 
 $litles = array(
     'home' => 'beranda',
-    'tentang' => 'about',
+    'tentang' => 'tentang',
     'kontak' => 'kontak',
     'show' => 'show',
     'edit' => 'edit',
     'tambah' => 'tambah',
+    'delete' => 'delete',
 );
 
 if (!$is_valid_page) {
