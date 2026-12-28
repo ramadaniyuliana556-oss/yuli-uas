@@ -1,6 +1,6 @@
 <div class="tentang-page">
+    
     <section class="tentang-hero">
-        <div class="tentang-icon">
             <i class="fas fa-graduation-cap"></i>
         </div>
 

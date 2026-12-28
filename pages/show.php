@@ -30,9 +30,6 @@ if (!$query) {
             <?php
             $no = 1;
             while ($data = mysqli_fetch_assoc($query)) {
-                echo "<prev>";
-                print_r($data);
-                echo "</prev>";
                 ?>
 
                 <tr>

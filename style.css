@@ -234,3 +234,76 @@ main h2 {
         font-size: 21px;
     }
 }
+.tentang-page {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+    color: #333;
+}
+.tentang-hero {
+    background: linear-gradient(135deg, #5426a8, #8054d6);
+    color: white;
+    padding: 45px 30px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 25px rgba(84, 38, 168, 0.2);
+}
+.tentang-hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.tentang-hero p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+.tentang-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.tentang-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #6c3ac5;
+    transition: 0.3s;
+}
+.tentang-card:hover {
+    transform: translatey(-8px);
+    box-shadow: 0 10px 25px rgba(84, 38, 168, 0.15);
+}
+.tentang-card h3 {
+    color: #6032aa;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+.tentang-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+.tentang-footer {
+    background: #f0eaff;
+    color: #6032aa;
+    text-align: center;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 18px;
+}
+.tentang-footer h3 {
+    margin-bottom: 12px;
+}
+@media (max-width: 768px) {
+    .tentang-grid {
+        grid-template-columns: 1fr;
+    }
+    .tentang-hero h2 {
+        font-size: 25px;
+    }
+    .tentang-page {
+        margin: 25px auto;
+        padding: 15px;
+    }
+}
