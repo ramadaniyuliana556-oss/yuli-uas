@@ -44,7 +44,7 @@ if (!$is_valid_page) {
         <a href="index.php?page=home">🏡Home</a>
         <a href="index.php?page=show">📋Data Mahasiswa</a>
         <a href="index.php?page=tambah">➕Tambah Data</a>
-        <a href="index.php?page=about">ℹ️Tentang</a>
+        <a href="index.php?page=tentang">ℹ️Tentang</a>
     </nav>
 </header>
 
